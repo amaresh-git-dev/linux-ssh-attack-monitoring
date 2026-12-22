@@ -15,3 +15,6 @@ A home lab dashboard that monitors SSH brute-force and login activity on Oracle 
 - Events by hour
 - Top attacking IPs
 - Successful logins
+![Dashboard]
+<img width="1308" height="632" alt="dashboard" src="https://github.com/user-attachments/assets/7cd09e63-4873-4222-80c9-53d3ed41da82" />
+
